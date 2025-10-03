@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ana",
+        "pais": "Colombia"
+    },
+    {
+        "id": 2,
+        "nombre": "Luis",
+        "pais": "México"
+    },
+    {
+        "id": 3,
+        "nombre": "María",
+        "pais": "Argentina"
+    },
+    {
+        "id": 3,
+        "nombre": "María",
+        "pais": "Argentina"
+    },
+    {
+        "id": 5,
+        "nombre": "Daniel",
+        "pais": "Colombia"
+    },
+    {
+        "id": 3,
+        "nombre": "María",
+        "pais": "Argentina"
+    },
+    {
+        "id": 7,
+        "nombre": "Emma",
+        "pais": "Colombia"
+    },
+    {
+        "id": 8,
+        "nombre": "Ethan",
+        "pais": "Colombia"
+    },
+    {
+        "id": 9,
+        "nombre": "ET",
+        "pais": "Colombia"
+    }
+]
